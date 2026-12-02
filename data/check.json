@@ -25,7 +25,7 @@
     "status": "OK"
   },
   "cursor": {
-    "detail": "mixed",
+    "detail": "text",
     "expected": 5,
     "missing": [
       "Hobby",
