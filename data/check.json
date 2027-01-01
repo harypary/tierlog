@@ -87,8 +87,12 @@
   "writesonic": {
     "detail": "mixed",
     "expected": 4,
-    "missing": [],
-    "resolved": 4,
-    "status": "OK"
+    "missing": [
+      "Starter",
+      "Basic",
+      "Growth"
+    ],
+    "resolved": 1,
+    "status": "PARTIAL"
   }
 }
